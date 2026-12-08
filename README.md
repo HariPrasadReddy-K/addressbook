@@ -507,3 +507,10 @@ The project focuses on:
 The Address Book Management System demonstrates how fundamental C programming concepts can be combined to develop a functional, structured and persistent contact management application.
 
 By integrating data structures, searching and sorting algorithms, input validation, file handling and modular programming, the project provides practical experience in software development and strengthens the programming foundations required for embedded systems and systems software engineering.
+
+
+## 👨‍💻 Author
+
+**Hari Prasad Reddy**
+
+*C Programmer | Aspiring Embedded Software Engineer*
